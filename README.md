@@ -2,7 +2,7 @@
 
 **Security Engineer** · AppSec · DevSecOps · IAM · AWS
 
-Mais de 14 anos em infraestrutura, redes e segurança. Encontro a falha, provo o impacto, atuo na correção e valido no reteste.
+Mais de 14 anos em infraestrutura, redes e segurança. Encontro falhas em aplicações e APIs, defino a correção com o time e valido no reteste. Em infraestrutura e automação, implemento diretamente.
 
 ## Projeto em destaque
 **[devsecops-lab](https://github.com/brunonita/devsecops-lab)**: pipeline de segurança e duas APIs em que cada ataque funciona na versão vulnerável e falha na corrigida.
@@ -14,6 +14,6 @@ Mais de 14 anos em infraestrutura, redes e segurança. Encontro a falha, provo o
 | Threat modeling (STRIDE) | [THREAT-MODEL.md](https://github.com/brunonita/devsecops-lab/blob/main/dotnet-bank-api/THREAT-MODEL.md) |
 | Node.js e MongoDB: NoSQL injection e menor privilégio | [node-mongo-api](https://github.com/brunonita/devsecops-lab/tree/main/node-mongo-api) |
 
-Laboratórios desenvolvidos com apoio de IA (Claude Code).
+Laboratórios montados com apoio de IA (Claude Code) e em estudo.
 
 [LinkedIn](https://linkedin.com/in/bruno-n-a26a8a73)
